@@ -1,0 +1,26 @@
+:root {
+  /* Tangerine direction — Direction A */
+  --accent:   #F26A2E;
+  --bg:       #FBF7EF;
+  --fg:       #1A1714;
+  --fg-soft:  #5A5048;
+  --rule:     rgba(26, 23, 20, 0.10);
+  --card:     #FFFCF6;
+
+  --font-sans:  'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Newsreader', 'Cormorant Garamond', serif;
+  --font-mono:  'JetBrains Mono', ui-monospace, monospace;
+
+  --radius-sm:  8px;
+  --radius-md:  16px;
+  --radius-lg:  28px;
+  --radius-full: 999px;
+}
+
+[data-theme="dark"] {
+  --bg:      #161310;
+  --fg:      #F4EFE6;
+  --fg-soft: #A39A8E;
+  --rule:    rgba(244, 239, 230, 0.12);
+  --card:    #1F1B17;
+}

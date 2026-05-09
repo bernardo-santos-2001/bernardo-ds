@@ -1,0 +1,29 @@
+import { Meta } from "@storybook/blocks";
+import * as ButtonStories from "./BDSButton.stories";
+
+<Meta of={ButtonStories} name="Overview" />
+
+# Button
+
+`BDSButton` is the primary action element. It renders as a `<button>` by default
+or as an `<a>` when an `href` is provided — same look, correct semantics.
+
+## When to use
+
+- `default` — secondary actions, nav controls, filter toggles
+- `primary` — the main CTA on a section (Download CV, Submit)
+- `ghost` — low-priority actions alongside a primary button
+- `cta` — inverted, high-contrast call to action (fg on bg)
+
+## Usage
+
+<pre>{`<BDSButton label="Download CV" variant="primary" />
+<BDSButton label="Open GitHub" variant="primary" href="https://github.com" />
+<BDSButton label="Get in touch" variant="ghost" @click="scrollToContact" />`}</pre>
+
+## Design decisions
+
+- **Always pill-shaped** — `border-radius: 999px` matches the Chip and the rest of the Tangerine system.
+- **Renders as `<a>` when href is set** — no wrapper needed, semantics stay correct.
+- **Primary uses a shadow** — `color-mix` shadow tied to `--accent` so it adapts if the token changes.
+- **CTA is inverted** — `var(--fg)` background on `var(--bg)` text, works in both light and dark automatically.

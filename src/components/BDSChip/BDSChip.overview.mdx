@@ -1,0 +1,27 @@
+import { Meta } from "@storybook/blocks";
+import * as ChipStories from "./BDSChip.stories";
+
+<Meta of={ChipStories} name="Overview" />
+
+# Chip
+
+The `BDSChip` is a compact label used to represent attributes, tags, filters, or statuses.
+It is intentionally generic — "skill chip" is just one usage.
+
+## When to use
+
+- Tagging content (skills, technologies, categories)
+- Filter controls (active filters in a search UI)
+- Status indicators (with `variant="accent"` for active states)
+- Dismissible selections (with `dismissible` for token inputs)
+
+## Usage
+
+<pre>{`<BDSChip label="Vue 3" variant="accent" />
+<BDSChip label="TypeScript" dismissible @dismiss="removeChip" />`}</pre>
+
+## Design decisions
+
+- **Monospace font** — `var(--font-mono)` gives chips a technical feel consistent with the Tangerine direction.
+- **No hardcoded border-radius** — uses `--radius-full` so it stays pill-shaped at every size.
+- **Dismiss is a real button** — accessible, keyboard-navigable, stops click propagation so it doesn't fire the parent `@click`.
