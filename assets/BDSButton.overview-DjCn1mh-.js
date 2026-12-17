@@ -1,4 +1,4 @@
-import{n as e}from"./lib-t1c-yWym.js";import{D as t}from"./components-CCNx_Nk1.js";import{c as n}from"./dist-BxigTCsP.js";var r=t();function i(t){let i={code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,ul:`ul`,...e(),...t.components};return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(n,{title:`BDS/Button/Overview`}),`
+import{n as e}from"./lib-D-es-vUY.js";import{D as t}from"./components-BhUucJpx.js";import{c as n}from"./dist-BIEH7JPm.js";var r=t();function i(t){let i={code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,ul:`ul`,...e(),...t.components};return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(n,{title:`BDS/Button/Overview`}),`
 `,(0,r.jsx)(i.h1,{id:`button`,children:`Button`}),`
 `,(0,r.jsxs)(i.p,{children:[(0,r.jsx)(i.code,{children:`BDSButton`}),` renders a `,(0,r.jsx)(i.code,{children:`<button>`}),`, or an `,(0,r.jsx)(i.code,{children:`<a>`}),` when you set `,(0,r.jsx)(i.code,{children:`href`}),`.`]}),`
 `,(0,r.jsx)(i.h2,{id:`when-to-use`,children:`When to use`}),`

@@ -1,0 +1,1 @@
+import{t as e}from"./lib-D-es-vUY.js";export{e as MDXProvider};

@@ -1,1 +1,0 @@
-import{t as e}from"./lib-t1c-yWym.js";export{e as MDXProvider};
