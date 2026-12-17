@@ -6,13 +6,10 @@
   "files": [
     "dist"
   ],
-  "main": "./dist/bernardo-ds.umd.cjs",
-  "module": "./dist/bernardo-ds.js",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/bernardo-ds.js",
-      "require": "./dist/bernardo-ds.umd.cjs"
+      "import": "./dist/bernardo-ds.js"
     },
     "./style.css": "./dist/style.css"
   },
@@ -21,8 +18,6 @@
     "dev": "storybook dev -p 6006",
     "test": "vitest run",
     "build": "vue-tsc -p .storybook --noEmit && vite build",
-    "build:storybook": "storybook build",
-    "release": "pnpm build && npm publish --access public",
     "deploy:storybook": "node scripts/deploy-storybook.mjs"
   },
   "peerDependencies": {

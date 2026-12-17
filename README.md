@@ -32,17 +32,17 @@ import "@bernardo-santos/ds/style.css";
 
 ## Tokens
 
-`style.css` includes the tokens from `src/tokens.css`. Set `data-theme="dark"` on the root element for the dark theme.
+`style.css` includes the tokens from [`src/tokens.css`](src/tokens.css), where you can see the values for both themes. Set `data-theme="dark"` on the root element for the dark theme.
 
-| Token                     | Use                           | Light     | Dark      |
-| ------------------------- | ----------------------------- | --------- | --------- |
-| `--bernardo-ds-accent`    | Primary button, accent chip   | `#1c4690` | `#9dbcf2` |
-| `--bernardo-ds-on-accent` | Text on the accent            | `#ffffff` | `#0e1a33` |
-| `--bernardo-ds-bg`        | Page background               | `#f6f8fa` | `#0e131c` |
-| `--bernardo-ds-card`      | Button and chip background    | `#ffffff` | `#171e2a` |
-| `--bernardo-ds-fg`        | Text                          | `#14213a` | `#e8edf5` |
-| `--bernardo-ds-fg-soft`   | Secondary text, hover borders | `#4a5a75` | `#a3b0c4` |
-| `--bernardo-ds-rule`      | Borders                       | `#b9c4d4` | `#39455a` |
+| Token                     | Use                           |
+| ------------------------- | ----------------------------- |
+| `--bernardo-ds-accent`    | Primary button, accent chip   |
+| `--bernardo-ds-on-accent` | Text on the accent            |
+| `--bernardo-ds-bg`        | Page background               |
+| `--bernardo-ds-card`      | Button and chip background    |
+| `--bernardo-ds-fg`        | Text                          |
+| `--bernardo-ds-fg-soft`   | Secondary text, hover borders |
+| `--bernardo-ds-rule`      | Borders                       |
 
 ### Sizes
 

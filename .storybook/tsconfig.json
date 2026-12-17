@@ -1,4 +1,4 @@
 {
-  "extends": "../tsconfig.app.json",
-  "include": ["../src/**/*.ts", "../src/**/*.vue", "./*.ts"]
+  "extends": "../tsconfig.json",
+  "include": ["../src/**/*.ts", "../src/**/*.vue", "./*.ts", "../vite.config.ts"]
 }
