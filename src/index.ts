@@ -1,3 +1,5 @@
+import "./tokens.css";
+
 export { default as BDSChip } from "./components/BDSChip/BDSChip.vue";
 export type {
   ChipProps,

@@ -1,19 +1,17 @@
 import { Meta } from "@storybook/blocks";
-import * as ButtonStories from "./BDSButton.stories";
 
-<Meta of={ButtonStories} name="Overview" />
+<Meta title="BDS/Button/Overview" />
 
 # Button
 
-`BDSButton` is the primary action element. It renders as a `<button>` by default
-or as an `<a>` when an `href` is provided — same look, correct semantics.
+`BDSButton` renders a `<button>`, or an `<a>` when you set `href`.
 
 ## When to use
 
-- `default` — secondary actions, nav controls, filter toggles
-- `primary` — the main CTA on a section (Download CV, Submit)
-- `ghost` — low-priority actions alongside a primary button
-- `cta` — inverted, high-contrast call to action (fg on bg)
+- `primary`: the main action in a section, such as "Download CV"
+- `default`: secondary actions
+- `ghost`: a quieter action next to a primary one
+- `cta`: a high-contrast button with the text and background colors swapped
 
 ## Usage
 
@@ -21,9 +19,8 @@ or as an `<a>` when an `href` is provided — same look, correct semantics.
 <BDSButton label="Open GitHub" variant="primary" href="https://github.com" />
 <BDSButton label="Get in touch" variant="ghost" @click="scrollToContact" />`}</pre>
 
-## Design decisions
+## Accessibility
 
-- **Always pill-shaped** — `border-radius: 999px` matches the Chip and the rest of the Tangerine system.
-- **Renders as `<a>` when href is set** — no wrapper needed, semantics stay correct.
-- **Primary uses a shadow** — `color-mix` shadow tied to `--accent` so it adapts if the token changes.
-- **CTA is inverted** — `var(--fg)` background on `var(--bg)` text, works in both light and dark automatically.
+- Text on the accent color uses `--on-accent`, which meets the WCAG AA contrast of 4.5:1.
+- A disabled link has no `href`, so the keyboard skips it. It keeps the link role and sets `aria-disabled`.
+- Keyboard focus shows a 2px outline in the accent color.

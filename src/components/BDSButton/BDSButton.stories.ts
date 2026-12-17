@@ -51,7 +51,7 @@ export const AsLink: Story = {
   args: { label: 'Open GitHub', href: 'https://github.com', variant: 'primary' },
 }
 
-export const HeroCTAs: Story = {
+export const PrimaryWithGhost: Story = {
   render: () => ({
     components: { BDSButton },
     template: `

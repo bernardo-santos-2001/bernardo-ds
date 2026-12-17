@@ -1,48 +1,30 @@
 import { Meta, Canvas } from "@storybook/blocks";
-import * as ButtonStories from "./BDSButton.stories";
+import { Default, Primary, Ghost, CTA, Sizes, Disabled, AsLink, PrimaryWithGhost } from "./BDSButton.stories";
 
-<Meta of={ButtonStories} name="Variants" />
+<Meta title="BDS/Button/Variants" />
 
-# Variants
+# Button variants
 
 ## Default
-
-Card background with a subtle border. Lifts on hover.
-
-<Canvas of={ButtonStories.Default} />
+<Canvas of={Default} />
 
 ## Primary
-
-Accent fill with a soft glow shadow. The go-to for main CTAs.
-
-<Canvas of={ButtonStories.Primary} />
+<Canvas of={Primary} />
 
 ## Ghost
-
-Transparent background. Use next to a Primary to create visual hierarchy.
-
-<Canvas of={ButtonStories.Ghost} />
+<Canvas of={Ghost} />
 
 ## CTA
-
-Inverted — foreground color as background. High contrast in both themes.
-
-<Canvas of={ButtonStories.CTA} />
+<Canvas of={CTA} />
 
 ## Sizes
-
-<Canvas of={ButtonStories.Sizes} />
+<Canvas of={Sizes} />
 
 ## Disabled
-
-<Canvas of={ButtonStories.Disabled} />
+<Canvas of={Disabled} />
 
 ## As a link
+<Canvas of={AsLink} />
 
-Renders as `<a>` when `href` is provided. Same styles, correct semantics.
-
-<Canvas of={ButtonStories.AsLink} />
-
-## Hero CTAs — real-world usage
-
-<Canvas of={ButtonStories.HeroCTAs} />
+## Primary with ghost
+<Canvas of={PrimaryWithGhost} />

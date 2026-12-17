@@ -1,5 +1,57 @@
-# Vue 3 + TypeScript + Vite
+# bernardo-ds
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A small Vue 3 design system in TypeScript, built for my portfolio. It has a button, a chip, and design tokens for light and dark themes. The cobalt blue and square corners come from azulejos, the painted tiles of Lisbon, where I live.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+[Open the Storybook](https://bernardo-santos-2001.github.io/bernardo-ds/)
+
+## Development
+
+```bash
+pnpm install
+pnpm dev              # Storybook at http://localhost:6006
+pnpm test             # unit tests and color contrast checks
+pnpm build            # type check, then build the library into dist/
+pnpm deploy:storybook # build Storybook and publish it to GitHub Pages
+```
+
+## Usage
+
+The package is not on npm yet. To try it, run `pnpm build && pnpm pack` and install the `.tgz` file in your project.
+
+```vue
+<script setup lang="ts">
+import { BDSButton, BDSChip } from "@bernardo-santos/ds";
+import "@bernardo-santos/ds/style.css";
+</script>
+
+<template>
+  <BDSButton label="Download CV" variant="primary" />
+  <BDSChip label="Vue 3" />
+</template>
+```
+
+## Tokens
+
+`style.css` includes the tokens from `src/tokens.css`. Set `data-theme="dark"` on the root element for the dark theme.
+
+| Token         | Use                           | Light     | Dark      |
+| ------------- | ----------------------------- | --------- | --------- |
+| `--accent`    | Primary button, accent chip   | `#1c4690` | `#9dbcf2` |
+| `--on-accent` | Text on the accent            | `#ffffff` | `#0e1a33` |
+| `--bg`        | Page background               | `#f6f8fa` | `#0e131c` |
+| `--card`      | Button and chip background    | `#ffffff` | `#171e2a` |
+| `--fg`        | Text                          | `#14213a` | `#e8edf5` |
+| `--fg-soft`   | Secondary text, hover borders | `#4a5a75` | `#a3b0c4` |
+| `--rule`      | Borders                       | `#b9c4d4` | `#39455a` |
+| `--radius`    | Button corners                | `4px`     | `4px`     |
+| `--radius-sm` | Chip corners                  | `2px`     | `2px`     |
+
+The package does not include the Instrument Sans font. Load it in your app, or the components use the system font.
+
+## Accessibility
+
+The tests check that text colors meet the WCAG AA contrast of 4.5:1 in both themes, and that a disabled link cannot be opened with the keyboard.
+
+## License
+
+[MIT](LICENSE)

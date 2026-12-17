@@ -34,7 +34,7 @@ export const Sizes: Story = {
   }),
 };
 
-export const SkillsExample: Story = {
+export const SkillsList: Story = {
   render: () => ({
     components: { BDSChip },
     template: `
@@ -50,15 +50,6 @@ export const SkillsExample: Story = {
 };
 
 export const DarkMode: Story = {
-  render: () => ({
-    components: { BDSChip },
-    template: `
-      <div style="display:flex;flex-wrap:wrap;gap:8px;padding:24px;background:var(--bg);">
-        <BDSChip label="Vue.js"      />
-        <BDSChip label="TypeScript"  />
-        <BDSChip label="Angular"     />
-        <BDSChip label="Tailwind"    />
-      </div>
-    `,
-  }),
+  ...SkillsList,
+  globals: { theme: "dark" },
 };

@@ -1,24 +1,23 @@
-import { defineConfig } from 'vite'
-import vue from '@vitejs/plugin-vue'
-import { resolve } from 'path'
-import dts from 'vite-plugin-dts'
+import { defineConfig } from "vitest/config";
+import vue from "@vitejs/plugin-vue";
+import { resolve } from "path";
+import dts from "vite-plugin-dts";
 
 export default defineConfig({
-  plugins: [
-    vue(),
-    dts({ insertTypesEntry: true }),
-  ],
+  plugins: [vue(), dts({ tsconfigPath: "./tsconfig.app.json", entryRoot: "src", exclude: ["src/**/*.stories.ts", "src/**/*.test.ts"] })],
+  test: { environment: "happy-dom" },
   build: {
     lib: {
-      entry: resolve(__dirname, 'src/index.ts'),
-      name: 'BernardoDS',
-      fileName: 'bernardo-ds',
+      entry: resolve(__dirname, "src/index.ts"),
+      name: "BernardoDS",
+      fileName: "bernardo-ds",
+      cssFileName: "style",
     },
     rollupOptions: {
-      external: ['vue'],
+      external: ["vue"],
       output: {
-        globals: { vue: 'Vue' },
+        globals: { vue: "Vue" },
       },
     },
   },
-})
+});

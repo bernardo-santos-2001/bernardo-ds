@@ -1,26 +1,18 @@
-import { Meta, Canvas, Story } from "@storybook/blocks";
-import * as ChipStories from "./BDSChip.stories";
+import { Meta, Canvas } from "@storybook/blocks";
+import { Default, Accent, Sizes, SkillsList } from "./BDSChip.stories";
 
-<Meta of={ChipStories} name="Variants" />
+<Meta title="BDS/Chip/Variants" />
 
-# Variants
+# Chip variants
 
 ## Default
-
-Neutral background using `--rule`. Use for inactive tags and metadata.
-
-<Canvas of={ChipStories.Default} />
+<Canvas of={Default} />
 
 ## Accent
-
-Filled with `--accent`. Use for active filters, highlighted skills, or selected states.
-
-<Canvas of={ChipStories.Accent} />
+<Canvas of={Accent} />
 
 ## Sizes
+<Canvas of={Sizes} />
 
-<Canvas of={ChipStories.Sizes} />
-
-## Real-world — Skills list
-
-<Canvas of={ChipStories.SkillsExample} />
+## Skills list
+<Canvas of={SkillsList} />

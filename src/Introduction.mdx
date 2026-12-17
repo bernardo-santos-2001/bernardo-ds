@@ -1,0 +1,25 @@
+import { Meta, Canvas, ColorPalette, ColorItem } from "@storybook/blocks";
+import { PrimaryWithGhost } from "./components/BDSButton/BDSButton.stories";
+import { SkillsList } from "./components/BDSChip/BDSChip.stories";
+import tile from "./tile.svg";
+
+<Meta title="Introduction" />
+
+<div style={{ height: 160, marginBottom: 32, background: `url("${tile}") 0 0 / 80px 80px` }} />
+
+# bernardo-ds
+
+A small Vue 3 design system for my portfolio. The cobalt blue and square corners come from azulejos, the painted tiles of Lisbon, where I live.
+
+<Canvas of={PrimaryWithGhost} />
+<Canvas of={SkillsList} />
+
+## Colors
+
+<ColorPalette>
+  <ColorItem title="--accent" subtitle="Primary button, accent chip" colors={{ light: "#1c4690", dark: "#9dbcf2" }} />
+  <ColorItem title="--bg" subtitle="Page background" colors={{ light: "#f6f8fa", dark: "#0e131c" }} />
+  <ColorItem title="--card" subtitle="Button and chip background" colors={{ light: "#ffffff", dark: "#171e2a" }} />
+  <ColorItem title="--fg" subtitle="Text" colors={{ light: "#14213a", dark: "#e8edf5" }} />
+  <ColorItem title="--rule" subtitle="Borders" colors={{ light: "#b9c4d4", dark: "#39455a" }} />
+</ColorPalette>

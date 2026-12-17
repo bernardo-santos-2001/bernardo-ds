@@ -1,57 +1,50 @@
 <template>
   <span :class="['chip', `chip--${variant}`, `chip--${size}`]">
     <slot name="icon" />
-    <span class="chip__label">{{ label }}</span>
+    <span>{{ label }}</span>
   </span>
 </template>
 
 <script setup lang="ts">
-import { chipDefaults } from './BDSChip.props'
-import type { ChipProps } from './BDSChip.props'
+import { chipDefaults } from "./BDSChip.props";
+import type { ChipProps } from "./BDSChip.props";
 
-withDefaults(defineProps<ChipProps>(), chipDefaults)
+withDefaults(defineProps<ChipProps>(), chipDefaults);
 </script>
 
 <style scoped>
 .chip {
-  display:        inline-flex;
-  align-items:    center;
-  gap:            6px;
-  padding:        6px 12px;
-  border:         1px solid var(--rule);
-  border-radius:  999px;
-  background:     var(--card);
-  font-family:    var(--font-mono);
-  font-size:      13px;
-  line-height:    1;
-  white-space:    nowrap;
-  cursor:         default;
-  user-select:    none;
-  transition:     border-color 0.15s, color 0.15s, transform 0.15s;
-}
-
-.chip:hover {
-  border-color: var(--accent);
-  color:        var(--accent);
-  transform:    translateY(-1px);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  white-space: nowrap;
 }
 
 /* Sizes */
-.chip--sm { font-size: 11px; padding: 4px 10px; }
-.chip--md { font-size: 13px; padding: 6px 12px; }
-.chip--lg { font-size: 15px; padding: 8px 16px; }
+.chip--sm {
+  padding: 1px 5px;
+  font-size: 11px;
+  line-height: 16px;
+}
+.chip--md {
+  padding: 3px 7px;
+  font-size: 12px;
+  line-height: 16px;
+}
+.chip--lg {
+  padding: 3px 9px;
+  font-size: 14px;
+  line-height: 20px;
+}
 
 /* Variants */
 .chip--accent {
-  background:   var(--accent);
   border-color: var(--accent);
-  color:        #fff;
-}
-.chip--accent:hover {
-  background:   var(--accent);
-  border-color: var(--accent);
-  color:        #fff;
-  opacity:      0.88;
-  transform:    translateY(-1px);
+  color: var(--accent);
 }
 </style>
