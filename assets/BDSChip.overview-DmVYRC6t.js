@@ -1,4 +1,4 @@
-import{n as e}from"./lib-CJRPTqua.js";import{D as t}from"./components-B1VFuOXT.js";import{c as n}from"./dist-uyCHHneM.js";var r=t();function i(t){let i={code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,ul:`ul`,...e(),...t.components};return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(n,{title:`BDS/Chip/Overview`}),`
+import{n as e}from"./lib-t1c-yWym.js";import{D as t}from"./components-CCNx_Nk1.js";import{c as n}from"./dist-BxigTCsP.js";var r=t();function i(t){let i={code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,ul:`ul`,...e(),...t.components};return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(n,{title:`BDS/Chip/Overview`}),`
 `,(0,r.jsx)(i.h1,{id:`chip`,children:`Chip`}),`
 `,(0,r.jsxs)(i.p,{children:[(0,r.jsx)(i.code,{children:`BDSChip`}),` is a small label for tags, categories and statuses. It is not interactive, so it has no hover state.`]}),`
 `,(0,r.jsx)(i.h2,{id:`when-to-use`,children:`When to use`}),`

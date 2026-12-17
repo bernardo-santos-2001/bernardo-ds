@@ -1,4 +1,4 @@
-import{n as e}from"./lib-CJRPTqua.js";import{D as t}from"./components-B1VFuOXT.js";import{c as n,n as r}from"./dist-uyCHHneM.js";import{AsLink as i,CTA as a,Default as o,Disabled as s,Ghost as c,Primary as l,PrimaryWithGhost as u,Sizes as d}from"./BDSButton.stories-Dn-pgLHa.js";var f=t();function p(t){let p={h1:`h1`,h2:`h2`,...e(),...t.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(n,{title:`BDS/Button/Variants`}),`
+import{n as e}from"./lib-t1c-yWym.js";import{D as t}from"./components-CCNx_Nk1.js";import{c as n,n as r}from"./dist-BxigTCsP.js";import{AsLink as i,CTA as a,Default as o,Disabled as s,Ghost as c,Primary as l,PrimaryWithGhost as u,Sizes as d}from"./BDSButton.stories-BqmJDpCg.js";var f=t();function p(t){let p={h1:`h1`,h2:`h2`,...e(),...t.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(n,{title:`BDS/Button/Variants`}),`
 `,(0,f.jsx)(p.h1,{id:`button-variants`,children:`Button variants`}),`
 `,(0,f.jsx)(p.h2,{id:`default`,children:`Default`}),`
 `,(0,f.jsx)(r,{of:o}),`
