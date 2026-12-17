@@ -25,7 +25,7 @@ export const Sizes: Story = {
   render: () => ({
     components: { BDSChip },
     template: `
-      <div style="display:flex;align-items:center;gap:8px;">
+      <div style="display:flex;align-items:center;gap:var(--bernardo-ds-size-sm);">
         <BDSChip label="Small"  size="sm" />
         <BDSChip label="Medium" size="md" />
         <BDSChip label="Large"  size="lg" />
@@ -38,7 +38,7 @@ export const SkillsList: Story = {
   render: () => ({
     components: { BDSChip },
     template: `
-      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <div style="display:flex;flex-wrap:wrap;gap:var(--bernardo-ds-size-sm);">
         <BDSChip label="Vue 3"      variant="accent" />
         <BDSChip label="TypeScript" />
         <BDSChip label="Figma"      />

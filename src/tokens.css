@@ -1,24 +1,42 @@
 :root {
-  --accent: #1c4690;
-  --on-accent: #ffffff;
-  --bg: #f6f8fa;
-  --card: #ffffff;
-  --fg: #14213a;
-  --fg-soft: #4a5a75;
-  --rule: #b9c4d4;
+  --bernardo-ds-accent: #1c4690;
+  --bernardo-ds-on-accent: #ffffff;
+  --bernardo-ds-bg: #f6f8fa;
+  --bernardo-ds-card: #ffffff;
+  --bernardo-ds-fg: #14213a;
+  --bernardo-ds-fg-soft: #4a5a75;
+  --bernardo-ds-rule: #b9c4d4;
 
-  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --bernardo-ds-font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
 
-  --radius: 4px;
-  --radius-sm: 2px;
+  --bernardo-ds-size-xs: 0.25rem;
+  --bernardo-ds-size-sm: 0.5rem;
+  --bernardo-ds-size-md: 0.75rem;
+  --bernardo-ds-size-lg: 1rem;
+  --bernardo-ds-size-xl: 1.5rem;
+
+  --bernardo-ds-text-sm: 0.75rem;
+  --bernardo-ds-text-md: 0.875rem;
+  --bernardo-ds-text-lg: 1rem;
+
+  --bernardo-ds-radius: 0.25rem;
+  --bernardo-ds-radius-sm: 0.125rem;
+}
+
+/* More room from tablets up */
+@media (min-width: 48rem) {
+  :root {
+    --bernardo-ds-size-lg: 1.25rem;
+    --bernardo-ds-size-xl: 1.75rem;
+  }
 }
 
 [data-theme="dark"] {
-  --accent: #9dbcf2;
-  --on-accent: #0e1a33;
-  --bg: #0e131c;
-  --card: #171e2a;
-  --fg: #e8edf5;
-  --fg-soft: #a3b0c4;
-  --rule: #39455a;
+  --bernardo-ds-accent: #9dbcf2;
+  --bernardo-ds-on-accent: #0e1a33;
+  --bernardo-ds-bg: #0e131c;
+  --bernardo-ds-card: #171e2a;
+  --bernardo-ds-fg: #e8edf5;
+  --bernardo-ds-fg-soft: #a3b0c4;
+  --bernardo-ds-rule: #39455a;
 }

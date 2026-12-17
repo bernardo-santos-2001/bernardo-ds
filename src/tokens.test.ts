@@ -29,13 +29,18 @@ test.each([
 ])("text meets WCAG AA contrast in the %s theme", (_, t) => {
   expect(contrast("#000000", "#ffffff")).toBeCloseTo(21);
   for (const [text, surface] of [
-    ["--on-accent", "--accent"],
-    ["--accent", "--bg"],
-    ["--accent", "--card"],
-    ["--fg", "--bg"],
-    ["--fg", "--card"],
-    ["--fg-soft", "--bg"],
+    ["--bernardo-ds-on-accent", "--bernardo-ds-accent"],
+    ["--bernardo-ds-accent", "--bernardo-ds-bg"],
+    ["--bernardo-ds-accent", "--bernardo-ds-card"],
+    ["--bernardo-ds-fg", "--bernardo-ds-bg"],
+    ["--bernardo-ds-fg", "--bernardo-ds-card"],
+    ["--bernardo-ds-fg-soft", "--bernardo-ds-bg"],
   ]) {
     expect(contrast(t[text], t[surface]), `${text} on ${surface}`).toBeGreaterThanOrEqual(4.5);
   }
+});
+
+test.each(["BDSButton", "BDSChip"])("%s takes its sizes from tokens", (name) => {
+  const vue = readFileSync(`src/components/${name}/${name}.vue`, "utf8");
+  expect(vue.match(/(padding|gap|font-size|line-height)[\w-]*:[^;]*\dpx/g)).toBeNull();
 });

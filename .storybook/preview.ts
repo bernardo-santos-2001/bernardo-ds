@@ -22,7 +22,7 @@ const preview: Preview = {
       document.documentElement.dataset.theme = globals.theme;
       return {
         components: { story },
-        template: `<div style="padding: 24px; background: var(--bg); color: var(--fg)"><story /></div>`,
+        template: `<div style="padding: var(--bernardo-ds-size-xl); background: var(--bernardo-ds-bg); color: var(--bernardo-ds-fg)"><story /></div>`,
       };
     },
   ],

@@ -16,35 +16,33 @@ withDefaults(defineProps<ChipProps>(), chipDefaults);
 .chip {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sm);
-  background: var(--card);
-  color: var(--fg);
-  font-family: var(--font-sans);
+  gap: var(--bernardo-ds-size-xs);
+  border: 1px solid var(--bernardo-ds-rule);
+  border-radius: var(--bernardo-ds-radius-sm);
+  background: var(--bernardo-ds-card);
+  color: var(--bernardo-ds-fg);
+  font-family: var(--bernardo-ds-font-sans);
+  line-height: 1.5;
   white-space: nowrap;
 }
 
 /* Sizes */
 .chip--sm {
-  padding: 1px 5px;
-  font-size: 11px;
-  line-height: 16px;
+  padding: 0 var(--bernardo-ds-size-xs);
+  font-size: var(--bernardo-ds-text-sm);
 }
 .chip--md {
-  padding: 3px 7px;
-  font-size: 12px;
-  line-height: 16px;
+  padding: var(--bernardo-ds-size-xs) var(--bernardo-ds-size-sm);
+  font-size: var(--bernardo-ds-text-sm);
 }
 .chip--lg {
-  padding: 3px 9px;
-  font-size: 14px;
-  line-height: 20px;
+  padding: var(--bernardo-ds-size-xs) var(--bernardo-ds-size-md);
+  font-size: var(--bernardo-ds-text-md);
 }
 
 /* Variants */
 .chip--accent {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--bernardo-ds-accent);
+  color: var(--bernardo-ds-accent);
 }
 </style>

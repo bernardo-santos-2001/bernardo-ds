@@ -34,7 +34,7 @@ export const Sizes: Story = {
   render: () => ({
     components: { BDSButton },
     template: `
-      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+      <div style="display:flex;align-items:center;gap:var(--bernardo-ds-size-md);flex-wrap:wrap;">
         <BDSButton label="Small"  size="sm" />
         <BDSButton label="Medium" size="md" />
         <BDSButton label="Large"  size="lg" />
@@ -55,7 +55,7 @@ export const PrimaryWithGhost: Story = {
   render: () => ({
     components: { BDSButton },
     template: `
-      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+      <div style="display:flex;gap:var(--bernardo-ds-size-md);flex-wrap:wrap;">
         <BDSButton label="Download CV"  variant="primary" />
         <BDSButton label="Get in touch" variant="ghost"   />
       </div>

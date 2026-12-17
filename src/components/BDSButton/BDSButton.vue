@@ -28,13 +28,14 @@ const emit = defineEmits<{ click: [event: MouseEvent] }>();
 .btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: var(--card);
-  color: var(--fg);
-  font-family: var(--font-sans);
+  gap: var(--bernardo-ds-size-sm);
+  border: 1px solid var(--bernardo-ds-rule);
+  border-radius: var(--bernardo-ds-radius);
+  background: var(--bernardo-ds-card);
+  color: var(--bernardo-ds-fg);
+  font-family: var(--bernardo-ds-font-sans);
   font-weight: 500;
+  line-height: 1.5;
   text-decoration: none;
   cursor: pointer;
   transition:
@@ -43,63 +44,60 @@ const emit = defineEmits<{ click: [event: MouseEvent] }>();
 }
 
 .btn:hover {
-  border-color: var(--fg-soft);
+  border-color: var(--bernardo-ds-fg-soft);
 }
 
 .btn:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--bernardo-ds-accent);
   outline-offset: 2px;
 }
 
 /* Sizes */
 .btn--sm {
-  padding: 5px 11px;
-  font-size: 13px;
-  line-height: 20px;
+  padding: var(--bernardo-ds-size-xs) var(--bernardo-ds-size-md);
+  font-size: var(--bernardo-ds-text-sm);
 }
 .btn--md {
-  padding: 9px 15px;
-  font-size: 14px;
-  line-height: 20px;
+  padding: var(--bernardo-ds-size-sm) var(--bernardo-ds-size-lg);
+  font-size: var(--bernardo-ds-text-md);
 }
 .btn--lg {
-  padding: 11px 19px;
-  font-size: 16px;
-  line-height: 24px;
+  padding: var(--bernardo-ds-size-md) var(--bernardo-ds-size-xl);
+  font-size: var(--bernardo-ds-text-lg);
 }
 
 /* Variants */
 .btn--primary {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: var(--on-accent);
+  border-color: var(--bernardo-ds-accent);
+  background: var(--bernardo-ds-accent);
+  color: var(--bernardo-ds-on-accent);
 }
 .btn--cta {
-  border-color: var(--fg);
-  background: var(--fg);
-  color: var(--bg);
+  border-color: var(--bernardo-ds-fg);
+  background: var(--bernardo-ds-fg);
+  color: var(--bernardo-ds-bg);
 }
 
 /* An inner line on hover, like the painted border of a tile */
 .btn--primary:hover {
-  border-color: var(--accent);
+  border-color: var(--bernardo-ds-accent);
   box-shadow:
-    inset 0 0 0 2px var(--accent),
-    inset 0 0 0 3px var(--on-accent);
+    inset 0 0 0 2px var(--bernardo-ds-accent),
+    inset 0 0 0 3px var(--bernardo-ds-on-accent);
 }
 .btn--cta:hover {
-  border-color: var(--fg);
+  border-color: var(--bernardo-ds-fg);
   box-shadow:
-    inset 0 0 0 2px var(--fg),
-    inset 0 0 0 3px var(--bg);
+    inset 0 0 0 2px var(--bernardo-ds-fg),
+    inset 0 0 0 3px var(--bernardo-ds-bg);
 }
 
 .btn--ghost {
   border-color: transparent;
   background: transparent;
   text-decoration: underline;
-  text-decoration-color: var(--rule);
-  text-underline-offset: 4px;
+  text-decoration-color: var(--bernardo-ds-rule);
+  text-underline-offset: 0.25em;
 }
 .btn--ghost:hover {
   border-color: transparent;
